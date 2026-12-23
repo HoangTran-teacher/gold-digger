@@ -1,0 +1,8 @@
+// Sửa file này để đổi bài học.
+// words: ["tiếng Anh","nghĩa","hình"]   qa: ["câu hỏi","đáp án đúng","sai 1","sai 2"]
+const LESSONS = [
+{ name:"Đồ vật, con vật, đồ ăn",
+words:[["ball","quả bóng","⚽"],["book","quyển sách","📘"],["bike","xe đạp","🚲"],["bear","con gấu","🐻"],["cake","bánh kem","🍰"],["car","ô tô","🚗"],["cup","cái cốc","☕"],["cat","con mèo","🐱"],["cap","mũ lưỡi trai","🧢"],["card","tấm thiệp","💌"],["apple","quả táo","🍎"],["bag","cái túi","👜"],["hat","cái mũ","👒"],["can","lon nước","🥫"],["axe","cái rìu","🪓"],["door","cửa ra vào","🚪"],["duck","con vịt","🦆"],["dog","con chó","🐶"],["desk","bàn học",""],["doll","búp bê","🪆"],["fish","con cá","🐟"],["chips","khoai tây chiên","🍟"],["milk","sữa","🥛"],["chicken","con gà","🐔"],["ink","mực",""],["insect","côn trùng","🐞"],["red","màu đỏ","🔴"],["pencil","bút chì","✏️"],["bell","cái chuông","🔔"],["pen","bút mực","🖊️"],["elephant","con voi","🐘"],["egg","quả trứng","🥚"],["girl","bạn gái","👧"],["garden","khu vườn","🏡"],["goat","con dê","🐐"],["gate","cái cổng",""],["gorilla","khỉ đột","🦍"],["gift","món quà","🎁"],["head","cái đầu",""],["hand","bàn tay","✋"],["horse","con ngựa","🐴"],["hair","tóc","💇"],["hotdog","bánh mì xúc xích","🌭"],["house","ngôi nhà","🏠"]],
+qa:[["Hello, ___ name's Bill.","My","I","Me"],["___, Bill. See you!","Goodbye","Hello","Hi"],["I ___ a car.","have","am","is"],["This is ___ bag.","my","I","me"],["This ___ a dog.","is","am","are"],["I ___ milk.","like","likes","is"],["It's a ___ pen.","red","milk","dog"],["___ a garden.","There's","I'm","My"],["Touch your ___.","hair","milk","car"]],
+order:["My name is Bill","I have a car","This is my bag","I like milk","It is a red pen","Touch your hair"]}
+];
